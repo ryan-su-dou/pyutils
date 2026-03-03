@@ -1,0 +1,90 @@
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor / IDE folders (very common in 2025)
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-*
+*.swp
+*.swo
+
+# Environment / secrets (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+*.cert
+credentials.json
+
+# Build / dist folders (most common names)
+dist/
+build/
+out/
+target/
+bin/
+obj/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+.output/
+
+# Package managers
+node_modules/
+.pnp/
+.pnpm-store/
+bun.lockb
+yarn.lock  # ← keep this if you want reproducible installs, otherwise ignore
+package-lock.json  # ← same logic
+
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs & temporary files
+*.log
+*.logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log
+*.tmp
+*.temp
+*~
+
+# Testing / coverage
+.nyc_output/
+.jest/
+playwright-report/
+test-results/
+
+# Docker & containers
+.dockerignore  # ← usually you want this tracked, but sometimes people ignore it
+Dockerfile.*   # dev-specific Dockerfiles
+
+# OS-specific
+.AppleDouble
+.Trashes
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
